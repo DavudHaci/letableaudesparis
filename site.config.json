@@ -1,0 +1,23 @@
+{
+  "siteName": "Le Tableau des Paris",
+  "domain": "letableaudesparis.com",
+  "lastChecked": "2026-12-28",
+  "publisher": {
+    "fullName": "Mübariz Zeynalov",
+    "status": "Personne physique",
+    "registration": null,
+    "vat": null,
+    "address": "Təzəkənd kəndi, Cəlilabad rayonu, Cəlilabad 1235, Azerbaïdjan",
+    "phone": null,
+    "email": null
+  },
+  "host": {
+    "name": "Vercel Inc.",
+    "address": "440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis",
+    "email": "privacy@vercel.com",
+    "logRetention": "un jour au plus pour les journaux que l’éditeur peut consulter ; Vercel peut conserver d’autres données selon sa propre politique",
+    "transfersOutsideEU": "Vercel Inc. est établie aux États-Unis. Elle est certifiée au titre du cadre de protection des données UE–États-Unis et applique aussi les clauses contractuelles types de la Commission européenne. L’éditeur est établi en Azerbaïdjan, pays sans décision d’adéquation de la Commission européenne : vos messages y sont lus"
+  },
+  "updateFrequency": "sans périodicité fixe",
+  "legalUpdated": "2026-12-29"
+}
