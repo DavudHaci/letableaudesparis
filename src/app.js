@@ -1,10 +1,3 @@
-const buttons=[...document.querySelectorAll('[data-filter]')];
-buttons.forEach(b=>b.addEventListener('click',()=>{
-  buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));
-  let n=0;
-  document.querySelectorAll('tr.op').forEach(r=>{r.hidden=b.dataset.filter!=='all'&&!r.dataset.tags.split(' ').includes(b.dataset.filter);r.nextElementSibling.hidden=r.hidden;if(!r.hidden)n++;});
-  document.getElementById('count').textContent=n+' sites affichés';
-}));
 const calc=document.getElementById('calc');
 if(calc){
   const f=(x,d)=>x.toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});

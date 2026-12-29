@@ -20,10 +20,7 @@ h2{font-size:26px;margin:46px 0 10px}h3{font-size:19px;margin:26px 0 4px}
 p,li{max-width:68ch}.lead{font-size:19px;color:var(--soft);margin-top:0}
 .facts{background:var(--wash);padding:16px 20px;margin:26px 0 18px;font-size:15px}
 .facts p{margin:0 0 4px;max-width:none}.facts p:last-child{margin:0}
-fieldset{border:0;padding:0;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-legend{float:left;font-weight:600;margin-right:8px;padding:0}
 button{font:inherit;font-size:15px;min-height:44px;padding:6px 16px;background:#fff;color:var(--ink);border:1px solid var(--soft);border-radius:4px;cursor:pointer}
-button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4}
 th,td{text-align:left;padding:13px 12px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
 thead th{border-bottom:2px solid var(--ink);font-size:14px}
